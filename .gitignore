@@ -61,13 +61,21 @@ yarn-error.log*
 *.db-wal
 *.zip
 
-# Keep supplementary submission material outside this repository.
-/docs/
-/examples/
+# Publish only the requested guide, API examples, demo Markdown and screenshots.
+/docs/*
+!/docs/API.md
+!/docs/screenshots/
+/docs/screenshots/*
+!/docs/screenshots/*.png
+/examples/*
+!/examples/demo/
+/examples/demo/*
+!/examples/demo/*.md
 /presentations/
 /screenshots/
 /.github/
 /README*
+!/README.md
 /SECURITY.md
 /VALIDATION.md
 /scripts/check-publication.mjs
