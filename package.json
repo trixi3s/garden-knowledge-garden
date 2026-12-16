@@ -19,9 +19,7 @@
     "test:http": "node --test tests/local-http.test.mjs",
     "test:e2e": "node tests/browser-flow.mjs",
     "test:ai:e2e": "node tests/ai-browser-flow.mjs",
-    "test:onboarding": "node tests/onboarding-browser-flow.mjs",
-    "check:secrets": "node scripts/check-publication.mjs",
-    "test:http:isolated": "node scripts/test-http-isolated.mjs"
+    "test:onboarding": "node tests/onboarding-browser-flow.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.7.0",

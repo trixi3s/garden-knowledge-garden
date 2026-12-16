@@ -60,3 +60,15 @@ yarn-error.log*
 *.db-shm
 *.db-wal
 *.zip
+
+# Keep supplementary submission material outside this repository.
+/docs/
+/examples/
+/presentations/
+/screenshots/
+/.github/
+/README*
+/SECURITY.md
+/VALIDATION.md
+/scripts/check-publication.mjs
+/scripts/test-http-isolated.mjs
