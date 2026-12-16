@@ -1,0 +1,289 @@
+/* Fine, compact UI. Flower geometry, growth and service behavior are unchanged. */
+.garden-atmosphere .site-header { width:164px; padding:24px 14px 16px; }
+.garden-atmosphere .logo-button { margin-bottom:30px; }
+.garden-atmosphere .logo-lockup { font-size:18px; gap:7px; font-weight:400; }
+.garden-atmosphere .botanical-brand-mark { font-size:26px; }
+.garden-atmosphere .brand-wordmark small { font-size:8px; letter-spacing:.04em; }
+.garden-atmosphere .app-shell .lucide { stroke-width:1.25; }
+.garden-atmosphere .main-nav { gap:5px; }
+.garden-atmosphere .main-nav button { padding:9px 10px; gap:9px; border-radius:8px; line-height:1.35; font-weight:400; }
+.garden-atmosphere .main-nav button>svg { width:16px; height:16px; }
+.garden-atmosphere .nav-label { gap:0; }
+.garden-atmosphere .nav-label>b { font-size:12px; font-weight:400; line-height:1.45; }
+.garden-atmosphere .main-nav .nav-caption { display:none; }
+.garden-atmosphere .main-nav .nav-3d { font-size:8px; padding:0 3px; border-radius:3px; }
+.garden-atmosphere .main-nav button.active { background:#8be8cb12; border-color:#8be8cb40; }
+.garden-atmosphere .header-right { padding-top:13px; gap:5px; }
+.garden-atmosphere .library-count { padding:7px 8px; font-size:11px; border-radius:7px; border-color:#7e9faa30; }
+.garden-atmosphere .library-count b { margin-left:5px; }
+.garden-atmosphere .icon-button { width:26px; height:26px; border-radius:6px; }
+.garden-atmosphere .icon-button svg { width:16px; height:16px; }
+.garden-atmosphere main,
+.garden-atmosphere .site-footer { margin-left:164px; width:calc(100% - 164px); padding-left:28px; padding-right:28px; }
+.garden-atmosphere .put-hero { min-height:255px; padding:25px 0 20px; }
+.garden-atmosphere .hero h1 { font-size:30px; font-weight:400; margin-top:10px; line-height:1.35; }
+.garden-atmosphere .eyebrow { font-size:9px; }
+.garden-atmosphere .hero-description { font-size:13px; margin-top:11px; line-height:1.75; }
+.garden-atmosphere .hero-index { font-size:10px; padding:4px 9px; margin-top:12px; border-color:#888da730; }
+.garden-atmosphere .botanical-specimen { height:235px; top:7px; width:40%; }
+.garden-atmosphere .specimen-note-b { padding:5px 8px; border-radius:6px; }
+.garden-atmosphere .centered-hero { padding:23px 0 17px; }
+.garden-atmosphere .centered-hero h1 { font-size:25px; }
+.garden-atmosphere .centered-hero .hero-description { font-size:13px; margin-top:7px; }
+.garden-atmosphere .space-hero { padding:23px 0 12px; }
+.garden-atmosphere .section-top { margin-bottom:10px; gap:12px; }
+.garden-atmosphere .section-top h2,
+.garden-atmosphere .library-toolbar h2 { font-size:15px; font-weight:400; }
+.garden-atmosphere .section-top>span { font-size:11px; }
+.garden-atmosphere .capture-card { border-radius:12px; border-color:#7e9faa35; box-shadow:none; }
+.garden-atmosphere .unified-dropzone { min-height:176px; padding:0; }
+.garden-atmosphere .unified-drop-target { min-height:138px; padding:15px 12px 10px; }
+.garden-atmosphere .unified-drop-target strong { font-size:14px; line-height:1.5; margin:8px 0 3px; font-weight:400; }
+.garden-atmosphere .unified-drop-target>span:not(.drop-art) { font-size:12px; line-height:1.5; }
+.garden-atmosphere .unified-drop-target small { font-size:10px; margin-top:8px; line-height:1.6; }
+.garden-atmosphere .dropzone-hint { font-size:10px; line-height:1.6; margin:0; padding:0 12px 12px; }
+.garden-atmosphere .drop-art { transform:scale(.68); margin-bottom:0; height:42px; }
+.garden-atmosphere .unified-text-area { min-height:136px; padding:14px 16px 10px; gap:8px; }
+.garden-atmosphere .unified-text-area textarea { min-height:65px; font-size:13px; line-height:1.7; padding:0; }
+.garden-atmosphere .primary-button,
+.garden-atmosphere .secondary-button,
+.garden-atmosphere .danger-button { min-height:30px; padding:5px 11px; font-size:12px; font-weight:400; line-height:1.45; border-radius:7px; box-shadow:none; }
+.garden-atmosphere :is(.primary-button,.secondary-button,.danger-button)>svg { width:14px; height:14px; }
+.garden-atmosphere .secondary-button { border-color:#7e9faa40; }
+.garden-atmosphere .unified-submit { min-width:72px; height:30px; min-height:30px; padding:5px 10px; }
+.garden-atmosphere .unified-bottom { padding:8px 16px; min-height:38px; }
+.garden-atmosphere .unified-bottom>span { font-size:10px; }
+.garden-atmosphere .options-toggle,
+.garden-atmosphere .text-button { font-size:11px; font-weight:400; }
+.garden-atmosphere .unified-options { padding:13px 16px; }
+.garden-atmosphere .privacy-note { margin-top:9px; font-size:10px; }
+.garden-atmosphere .extra-fields label,
+.garden-atmosphere .edit-form label { font-size:11px; }
+.garden-atmosphere :is(.extra-fields,.edit-form) :is(input,textarea,select) { padding:7px 9px; font-size:13px; border-radius:6px; border-color:#7e9faa35; }
+.garden-atmosphere .recent-section { margin-top:21px; }
+.garden-atmosphere .resource-grid { gap:12px; }
+.garden-atmosphere .resource-card { border-radius:10px; border-color:#7e9faa30; }
+.garden-atmosphere .resource-cover { height:76px; }
+.garden-atmosphere .cover-icon { width:32px; height:32px; border-radius:8px; }
+.garden-atmosphere .cover-icon svg { width:20px; height:20px; }
+.garden-atmosphere .resource-info { padding:11px 12px; }
+.garden-atmosphere .resource-info h3 { font-size:14px; margin-top:8px; font-weight:400; line-height:1.5; }
+.garden-atmosphere .resource-info>p { font-size:12px; line-height:1.65; margin-top:6px; min-height:39px; }
+.garden-atmosphere .resource-meta,
+.garden-atmosphere .resource-bottom,
+.garden-atmosphere .kind-label,
+.garden-atmosphere .tag-preview { font-size:10px; }
+.garden-atmosphere .resource-bottom { margin-top:11px; padding-top:8px; }
+.garden-atmosphere .bookmark-button { width:24px; height:24px; border-radius:6px; top:8px; right:8px; }
+.garden-atmosphere .bookmark-button>svg { width:14px; height:14px; }
+.garden-atmosphere .resource-row .resource-cover { height:auto; width:64px; min-height:64px; }
+.garden-atmosphere .resource-row .resource-info { padding:10px 12px; }
+.garden-atmosphere .resource-row .resource-info>p { min-height:0; }
+.garden-atmosphere .process-strip { margin-top:21px; padding:17px 0 19px; gap:15px; }
+.garden-atmosphere .process-strip strong { font-size:12px; font-weight:400; }
+.garden-atmosphere .process-strip p { font-size:11px; }
+.garden-atmosphere .process-icon { width:30px; height:30px; border-radius:7px; }
+.garden-atmosphere .process-icon>svg { width:16px; height:16px; }
+.garden-atmosphere .search-box { min-height:42px; padding:7px 12px; gap:10px; border-radius:9px; border-color:#7e9faa40; }
+.garden-atmosphere .search-box>svg { width:17px; height:17px; }
+.garden-atmosphere .search-box input { font-size:14px; height:25px; line-height:25px; }
+.garden-atmosphere .search-box kbd { font-size:10px; padding:1px 5px; border-radius:4px; }
+.garden-atmosphere .search-suggestions { font-size:11px; gap:7px; margin-top:9px; }
+.garden-atmosphere .search-suggestions button { font-size:11px; padding:3px 7px; border-color:#888da72d; }
+.garden-atmosphere .library-layout { margin-top:18px; gap:14px; }
+.garden-atmosphere .library-sidebar { padding-bottom:12px; gap:5px; }
+.garden-atmosphere .library-sidebar>button { min-height:28px; padding:4px 8px; font-size:11px; gap:5px; line-height:1.5; border-color:#7e9faa25; }
+.garden-atmosphere .library-sidebar>button.active { border-color:#8be8cb45; background:#8be8cb18; }
+.garden-atmosphere .library-sidebar>button b { font-size:10px; }
+.garden-atmosphere .library-sidebar>button svg { width:13px; height:13px; }
+.garden-atmosphere .library-toolbar { gap:12px; }
+.garden-atmosphere .toolbar-right { gap:7px; }
+.garden-atmosphere .toolbar-right select { padding:4px 23px 4px 8px; font-size:11px; height:28px; border-radius:6px; border-color:#7e9faa35; }
+.garden-atmosphere .layout-switch { padding:2px; border-radius:6px; border-color:#7e9faa35; }
+.garden-atmosphere .layout-switch button { width:23px; height:23px; border-radius:4px; }
+.garden-atmosphere .layout-switch button>svg { width:14px; height:14px; }
+.garden-atmosphere .type-filters { gap:4px; margin:10px 0 13px; padding-bottom:10px; }
+.garden-atmosphere .type-filters button { font-size:11px; padding:4px 7px; border-radius:6px; min-height:27px; gap:5px; }
+.garden-atmosphere .type-filters button>svg { width:13px; height:13px; }
+.garden-atmosphere .lab-intro { padding:6px 0 10px; gap:13px; }
+.garden-atmosphere .lab-intro h2 { font-size:14px; font-weight:400; }
+.garden-atmosphere .lab-intro>.secondary-button { padding:5px 9px; font-size:11px; border-radius:7px; }
+.garden-atmosphere .space-panel { border-radius:12px; border-color:#7e9faa35; box-shadow:none; }
+.garden-atmosphere .space-topbar { padding:8px 12px; }
+.garden-atmosphere .space-topbar>span,
+.garden-atmosphere .lab-select-toggle,
+.garden-atmosphere .lab-select-toggle.is-active { font-size:11px; gap:6px; }
+.garden-atmosphere .space-topbar>span>svg { width:14px; height:14px; }
+.garden-atmosphere .space-controls { border-radius:7px; padding:2px; border-color:#7e9faa40; }
+.garden-atmosphere .space-controls button { min-width:25px; height:25px; font-size:10px; padding:4px; }
+.garden-atmosphere .space-controls button>svg { width:13px; height:13px; }
+.garden-atmosphere .lab-source-panel { padding:14px 12px; }
+.garden-atmosphere .source-panel-head h3 { font-size:14px; font-weight:400; }
+.garden-atmosphere .source-panel-head>b { font-size:16px; }
+.garden-atmosphere .lab-source-panel>.muted { font-size:11px; line-height:1.7; }
+.garden-atmosphere .source-search input { font-size:12px; padding:7px 9px; border-radius:6px; border-color:#7e9faa35; }
+.garden-atmosphere .lab-source-row { padding:7px 3px; }
+.garden-atmosphere .lab-source-row strong { font-size:12px; font-weight:400; }
+.garden-atmosphere .lab-source-row small { font-size:10px; }
+.garden-atmosphere .botanical-garden .cluster-label { padding:5px 8px; max-width:156px; border-radius:4px; }
+.garden-atmosphere .botanical-garden .cluster-label>span { font-size:12px; font-weight:400; gap:5px; }
+.garden-atmosphere .botanical-garden .cluster-label small { font-size:10px; line-height:1.4; margin-top:3px; }
+.garden-atmosphere .botanical-garden .flower-node-label { max-width:115px; font-size:10px; padding:4px 7px; border-radius:4px; }
+.garden-atmosphere .lab-workbench { margin-top:14px; border-radius:11px; border-color:#7e9faa35; }
+.garden-atmosphere .lab-mode-tabs { padding:4px; gap:3px; }
+.garden-atmosphere .lab-mode-tabs button { font-size:12px; font-weight:400; padding:8px 6px; gap:6px; border-radius:7px; }
+.garden-atmosphere .lab-mode-tabs button svg { width:15px; height:15px; }
+.garden-atmosphere .lab-operation,
+.garden-atmosphere .lab-results { padding:16px 18px; }
+.garden-atmosphere .lab-operation-title h3 { font-size:14px; font-weight:400; line-height:1.7; }
+.garden-atmosphere .lab-operation-title .eyebrow { font-size:9px; }
+.garden-atmosphere .selected-sources { margin:12px 0; }
+.garden-atmosphere .selected-sources>span { font-size:10px; padding:4px 6px; border-radius:6px; }
+.garden-atmosphere .selected-sources>p { font-size:11px; }
+.garden-atmosphere .lab-question-label { font-size:12px; font-weight:400; }
+.garden-atmosphere .lab-operation textarea { min-height:72px; padding:9px 11px; border-radius:7px; font-size:13px; border-color:#7e9faa35; }
+.garden-atmosphere .lab-action-row { margin-top:13px; }
+.garden-atmosphere .lab-results,
+.garden-atmosphere .lab-history { border-radius:11px; border-color:#7e9faa35; }
+.garden-atmosphere .lab-history { padding:15px 18px; }
+.garden-atmosphere .lab-results-head h2 { font-size:14px; font-weight:400; }
+.garden-atmosphere .ai-body { font-size:13px; line-height:1.85; }
+.garden-atmosphere .fusion-result>h3 { font-size:20px; font-weight:400; }
+.garden-atmosphere .analysis-summary { font-size:14px; }
+.garden-atmosphere .finding-card { padding:14px; border-radius:9px; }
+.garden-atmosphere .finding-card h3 { font-size:16px; font-weight:400; }
+.garden-atmosphere .finding-card>p,
+.garden-atmosphere .finding-question strong { font-size:13px; }
+.garden-atmosphere .import-monitor { margin-top:17px; padding:16px; border-radius:11px; }
+.garden-atmosphere .import-monitor-head h2 { font-size:14px; font-weight:400; }
+.garden-atmosphere .import-monitor-head p { font-size:11px; }
+.garden-atmosphere .import-job { padding:10px 0; }
+.garden-atmosphere .job-content strong { font-size:12px; font-weight:400; }
+.garden-atmosphere .job-content>span { font-size:11px; }
+.garden-atmosphere .modal { width:480px; border-radius:12px; border-color:#7e9faa40; }
+.garden-atmosphere .modal-wide { width:660px; }
+.garden-atmosphere .detail-content { padding:28px 28px 0; }
+.garden-atmosphere .detail-content h2 { font-size:21px; font-weight:400; }
+.garden-atmosphere .detail-note p,
+.garden-atmosphere .detail-body pre { font-size:13px; }
+.garden-atmosphere .detail-actions { padding-top:18px; padding-bottom:22px; }
+.garden-atmosphere .help-content { padding:28px; }
+.garden-atmosphere .help-content h2 { font-size:24px; }
+.garden-atmosphere .help-step h3 { font-size:14px; font-weight:400; }
+.garden-atmosphere .help-step p { font-size:12px; }
+.garden-atmosphere .menu-content button,
+.garden-atmosphere .menu-content a { padding:7px 9px; font-size:12px; }
+.garden-atmosphere .account-menu .menu-content { padding:6px; border-radius:9px; }
+.garden-atmosphere .toast { font-size:12px; padding:11px 14px; border-radius:9px; }
+.garden-atmosphere .site-footer { margin-top:16px; padding-top:16px; padding-bottom:18px; }
+
+@media (min-width:1440px) {
+  .garden-atmosphere .resource-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+@media (min-width:1700px) {
+  .garden-atmosphere main,.garden-atmosphere .site-footer { padding-left:38px; padding-right:38px; }
+  .garden-atmosphere .put-hero { min-height:280px; }
+  .garden-atmosphere .hero h1 { font-size:33px; }
+  .garden-atmosphere .centered-hero h1 { font-size:27px; }
+  .garden-atmosphere .botanical-specimen { height:255px; }
+}
+@media (min-width:901px) and (max-width:1200px) {
+  .garden-atmosphere .site-header { width:154px; padding:23px 12px 15px; }
+  .garden-atmosphere main,.garden-atmosphere .site-footer { margin-left:154px; width:calc(100% - 154px); padding-left:22px; padding-right:22px; }
+  .garden-atmosphere .logo-lockup { font-size:17px; }
+  .garden-atmosphere .hero h1 { font-size:28px; }
+  .garden-atmosphere .centered-hero h1 { font-size:24px; }
+  .garden-atmosphere .put-hero { min-height:245px; }
+  .garden-atmosphere .botanical-specimen { height:225px; }
+}
+@media (max-width:900px) {
+  .garden-atmosphere .app-shell { padding-bottom:76px; }
+  .garden-atmosphere .site-header { width:100%; height:54px; padding:0 18px; }
+  .garden-atmosphere .logo-button { margin:0; }
+  .garden-atmosphere .logo-lockup { font-size:17px; }
+  .garden-atmosphere .botanical-brand-mark { font-size:25px; }
+  .garden-atmosphere main,.garden-atmosphere .site-footer { width:100%; margin-left:0; padding-left:20px; padding-right:20px; }
+  .garden-atmosphere .header-right { padding:0; gap:8px; }
+  .garden-atmosphere .library-count { padding:6px 0; }
+  .garden-atmosphere .header-right .icon-button { width:30px; height:30px; border-radius:7px; }
+  .garden-atmosphere .main-nav { height:48px; padding:4px; gap:4px; border-radius:12px; left:20px; right:20px; border-color:#7e9faa45; }
+  .garden-atmosphere .main-nav button { padding:5px 8px; border-radius:8px; gap:6px; }
+  .garden-atmosphere .main-nav button.active { background:#8be8cb17; color:#b7f3da; border:1px solid #8be8cb40; }
+  .garden-atmosphere .nav-label>b { font-size:12px; }
+  .garden-atmosphere .main-nav button>svg { width:16px; height:16px; }
+  .garden-atmosphere .put-hero { min-height:255px; }
+  .garden-atmosphere .botanical-specimen { height:235px; }
+  .garden-atmosphere :is(input,textarea) { scroll-margin-bottom:80px; }
+  .garden-atmosphere .toast { bottom:76px; }
+}
+@media (max-width:700px) {
+  .garden-atmosphere .site-header { padding:0 16px; }
+  .garden-atmosphere main,.garden-atmosphere .site-footer { padding-left:16px; padding-right:16px; }
+  .garden-atmosphere .put-hero { min-height:405px; padding:20px 0 0; }
+  .garden-atmosphere .hero h1 { font-size:27px; margin-top:9px; }
+  .garden-atmosphere .hero-description { font-size:13px; margin-top:10px; }
+  .garden-atmosphere .hero-index { font-size:10px; margin-top:10px; }
+  .garden-atmosphere .botanical-specimen { top:214px; height:180px; right:4%; width:92%; }
+  .garden-atmosphere .specimen-note-a { font-size:7px; top:37%; }
+  .garden-atmosphere .specimen-note-b { font-size:7px; padding:4px 6px; }
+  .garden-atmosphere .specimen-caption { font-size:7px; }
+  .garden-atmosphere .section-top h2 { font-size:14px; }
+  .garden-atmosphere .section-top>span { max-width:140px; font-size:10px; line-height:1.6; }
+  .garden-atmosphere .unified-dropzone { min-height:0; padding:0; }
+  .garden-atmosphere .unified-drop-target { min-height:132px; padding:13px 12px 9px; }
+  .garden-atmosphere .unified-drop-target strong { font-size:14px; }
+  .garden-atmosphere .dropzone-hint { padding:0 12px 10px; }
+  .garden-atmosphere .unified-text-area { min-height:0; padding:13px; gap:8px; }
+  .garden-atmosphere .unified-text-area textarea { min-height:66px; font-size:16px; }
+  .garden-atmosphere .unified-submit { min-height:34px; height:34px; }
+  .garden-atmosphere .unified-bottom { min-height:0; padding:8px 13px; }
+  .garden-atmosphere .unified-options { padding:13px; }
+  .garden-atmosphere .options-toggle { min-height:28px; }
+  .garden-atmosphere .resource-cover { height:76px; }
+  .garden-atmosphere .resource-info { padding:11px 12px; }
+  .garden-atmosphere .resource-info h3 { font-size:14px; }
+  .garden-atmosphere .recent-section { margin-top:18px; }
+  .garden-atmosphere .resource-grid { gap:11px; }
+  .garden-atmosphere .centered-hero { padding:19px 0 15px; }
+  .garden-atmosphere .centered-hero h1 { font-size:23px; }
+  .garden-atmosphere .centered-hero .hero-description { font-size:13px; }
+  .garden-atmosphere .search-box { min-height:42px; padding:7px 10px; }
+  .garden-atmosphere .search-box input { font-size:16px; }
+  .garden-atmosphere .search-suggestions { font-size:10px; gap:5px; }
+  .garden-atmosphere .search-suggestions button { padding:4px 6px; font-size:10px; }
+  .garden-atmosphere .library-sidebar { gap:5px; padding-bottom:10px; }
+  .garden-atmosphere .library-sidebar>button { min-height:30px; font-size:11px; padding:5px 8px; }
+  .garden-atmosphere .library-sidebar .sidebar-space-link { font-size:11px; }
+  .garden-atmosphere .type-filters button { min-height:30px; }
+  .garden-atmosphere .library-layout { margin-top:15px; gap:13px; }
+  .garden-atmosphere .lab-intro h2 { font-size:14px; }
+  .garden-atmosphere .lab-intro>.secondary-button { font-size:10px; min-height:30px; padding:5px 7px; }
+  .garden-atmosphere .lab-source-panel { padding:14px 12px; }
+  .garden-atmosphere .source-search input { font-size:16px; }
+  .garden-atmosphere .lab-operation,.garden-atmosphere .lab-results { padding:15px 13px; }
+  .garden-atmosphere .lab-mode-tabs button { padding:7px 4px; font-size:10px; gap:5px; }
+  .garden-atmosphere .lab-operation textarea,
+  .garden-atmosphere :is(.extra-fields,.edit-form) :is(input,textarea,select) { font-size:16px; }
+  .garden-atmosphere .lab-operation-title h3 { font-size:14px; }
+  .garden-atmosphere .lab-action-row { gap:12px; }
+  .garden-atmosphere .lab-action-row>.primary-button { min-height:34px; font-size:12px; }
+  .garden-atmosphere .botanical-garden .cluster-label { max-width:124px; padding:4px 6px; }
+  .garden-atmosphere .botanical-garden .cluster-label>span { font-size:11px; gap:4px; }
+  .garden-atmosphere .botanical-garden .cluster-label small { font-size:10px; }
+  .garden-atmosphere .botanical-garden .flower-node-label { max-width:100px; padding:4px 6px; }
+  .garden-atmosphere .finding-card { padding:12px; }
+  .garden-atmosphere .finding-card h3 { font-size:15px; }
+  .garden-atmosphere .import-monitor { padding:14px 12px; }
+  .garden-atmosphere .detail-content { padding:25px 18px 0; }
+  .garden-atmosphere .detail-content h2 { font-size:20px; }
+  .garden-atmosphere .help-content { padding:26px 20px; }
+}
+@media (max-width:370px) {
+  .garden-atmosphere .site-header { padding:0 13px; }
+  .garden-atmosphere main,.garden-atmosphere .site-footer { padding-left:13px; padding-right:13px; }
+  .garden-atmosphere .hero h1 { font-size:25px; }
+  .garden-atmosphere .centered-hero h1 { font-size:22px; }
+  .garden-atmosphere .main-nav { left:12px; right:12px; }
+}
+
+.garden-atmosphere .lab-saved-actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-top:20px}.garden-atmosphere .lab-action-row p[role="status"]{color:#bddfca}.garden-atmosphere .library-sidebar .ai-result-category{border-style:dashed}

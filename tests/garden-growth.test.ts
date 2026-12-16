@@ -1,0 +1,7 @@
+import {test}from'node:test';import assert from'node:assert/strict';
+import {categoryFlowers,gardenGrowth}from'../lib/garden-growth.ts';
+test('all six categories have a distinct silhouette and color',()=>{assert.equal(categoryFlowers.length,6);assert.equal(new Set(categoryFlowers.map(f=>f.kind)).size,6);assert.equal(new Set(categoryFlowers.map(f=>f.color)).size,6)});
+test('an empty category is a small living sprout without a bloom',()=>{const g=gardenGrowth(0);assert.equal(g.stage,'새싹');assert.equal(g.openness,0);assert.equal(g.bloomSize,0);assert.ok(g.stemHeight>0)});
+test('adding materials progresses from stem through bud to a fully open flower',()=>{assert.equal(gardenGrowth(1).stage,'줄기 성장');assert.equal(gardenGrowth(2).stage,'꽃봉오리');assert.equal(gardenGrowth(4).stage,'개화');assert.equal(gardenGrowth(8).stage,'만개');assert.equal(gardenGrowth(8).openness,1)});
+test('growth never shrinks as more materials are added and stays bounded',()=>{let previous=gardenGrowth(0);for(let n=1;n<=1000;n++){const g=gardenGrowth(n);for(const k of ['stemHeight','bloomSize','openness','scale']as const)assert.ok(g[k]>=previous[k],`${k} at ${n}`);assert.ok(g.stemHeight<=1.6&&g.bloomSize<=1.05&&g.scale<=.82);previous=g}});
+test('invalid counts cannot break the scene',()=>{assert.deepEqual(gardenGrowth(-1),gardenGrowth(0));assert.deepEqual(gardenGrowth(NaN),gardenGrowth(0));assert.deepEqual(gardenGrowth(Infinity),gardenGrowth(0));assert.deepEqual(gardenGrowth(2.8),gardenGrowth(2))});

@@ -1,0 +1,12 @@
+import React from 'react';
+import {createRoot} from 'react-dom/client';
+import Workspace from '../app/components/workspace';
+import '../app/globals.css';
+import '../app/botanical.css';
+import '../app/garden-theme.css';
+import '../app/garden-compact.css';
+import '../app/garden-onboarding.css';
+import GardenFrame from '../app/components/garden-frame';
+import {brand} from '../lib/brand';
+document.title=brand.title;
+createRoot(document.getElementById('root')!).render(<GardenFrame><Workspace signedIn={true} userName="나의 로컬 공간" localMode/></GardenFrame>);
