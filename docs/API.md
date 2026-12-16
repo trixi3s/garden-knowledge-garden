@@ -27,8 +27,8 @@ curl http://127.0.0.1:8787/api/health
 ```sh
 curl -X POST http://127.0.0.1:8787/api/resources \
   -F 'type=auto' \
-  -F 'title=가상 발표 메모' \
-  -F 'text=공개 시연용 메모입니다. 수요일에 자료 정리 서비스를 소개합니다.'
+  -F 'title=자료 정리 메모' \
+  -F 'text=공개용 가상 메모입니다. Markdown 문서와 링크를 한곳에 보관하고 검색합니다.'
 ```
 
 ## 예제 Markdown 저장
@@ -38,8 +38,8 @@ curl -X POST http://127.0.0.1:8787/api/resources \
 ```sh
 curl -X POST http://127.0.0.1:8787/api/resources \
   -F 'type=auto' \
-  -F 'file=@examples/demo/발표-계획-A.md;type=text/markdown' \
-  -F 'content=<examples/demo/발표-계획-A.md'
+  -F 'file=@examples/demo/자료-저장-예제.md;type=text/markdown' \
+  -F 'content=<examples/demo/자료-저장-예제.md'
 ```
 
 등록 응답의 `resource.id`를 이후 조회와 AI 요청의 자료 ID로 사용합니다. 같은 저장 요청을 재시도할 때는 동일한 UUID 형식의 `requestId`를 보내면 중복 등록을 방지합니다.
@@ -47,7 +47,7 @@ curl -X POST http://127.0.0.1:8787/api/resources \
 ## 검색과 AI 결과 필터
 
 ```sh
-curl --get http://127.0.0.1:8787/api/resources --data-urlencode 'q=예산'
+curl --get http://127.0.0.1:8787/api/resources --data-urlencode 'q=Markdown'
 curl 'http://127.0.0.1:8787/api/resources?aiKind=fusion'
 curl 'http://127.0.0.1:8787/api/resources?aiKind=debate'
 curl 'http://127.0.0.1:8787/api/resources?aiKind=analysis'
@@ -72,7 +72,7 @@ const request = {
   requestId: crypto.randomUUID(),
   kind: 'fusion',
   sourceIds: ['SOURCE_A_ID', 'SOURCE_B_ID'],
-  prompt: '자료 정리 계획과 3D 정원 개념을 결합해 새 서비스 아이디어를 만들어줘.'
+  prompt: '자료 저장·검색 방식과 3D 정원 개념을 결합해 새로운 활용 방법을 제안해줘.'
 };
 
 const response = await fetch('/api/ai/runs', {
